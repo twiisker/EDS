@@ -1,0 +1,11 @@
+def my_range(first : int, last : int, step : int):
+    i = first
+    while i <= last:
+        yield i
+        i += step
+
+for i in my_range(1, 10, 2):
+    print(i)
+
+g = my_range(1, 10, 2)
+print(list(g))
